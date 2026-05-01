@@ -4,4 +4,10 @@ SELECT * FROM actor;
 
 # Ejercicio 3. Selección de columnas - 0.5 puntos
 # Muestre únicamente el nombre y apellido de los actores.
-SELECT first_name, last_name FROM actor
+SELECT first_name, last_name FROM actor;
+
+# Ejercicio 4. Filtro 0.5 puntos
+# Muestre todas las películas cuyo costo de alquiler sea mayor a 3.00. Explique
+SELECT * FROM film
+WHERE rental_rate  > 3.00;
+
