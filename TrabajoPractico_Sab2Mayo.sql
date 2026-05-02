@@ -19,3 +19,8 @@ WHERE title LIKE 'A%';
 
 SELECT * FROM actor
 WHERE last_name LIKE '%SON';
+
+# Ejercicio 6. Ordenamiento - 0.5 puntos
+# Muestre las películas ordenadas por duración de mayor a menor.
+SELECT * FROM film
+ORDER BY length DESC;
