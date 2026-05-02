@@ -33,6 +33,9 @@ INNER JOIN category ON category.category_id = film_category.category_id;
 
 # TODO Ejercicio 8. - 1 punto
 # Muestre el nombre completo del cliente, su dirección y la ciudad donde vive.
+SELECT CONCAT(first_name, ' ', last_name) AS full_name, address, city FROM customer
+INNER JOIN address ON customer.address_id = address.address_id
+INNER JOIN city ON address.city_id = city.city_id;
 
 # TODO Ejercicio 9. - 1 punto
 # Muestre el nombre del cliente, la fecha del alquiler y el monto pagado.
